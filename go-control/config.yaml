@@ -1,0 +1,18 @@
+device:
+  id: LITTER-001
+  name: 猫砂盆-A区
+
+server:
+  endpoint: http://localhost:8080/api/litter-box/data
+  enter_endpoint: http://localhost:8080/api/litter-box/enter
+  heartbeat_endpoint: http://localhost:8080/api/litter-box/heartbeat
+
+command:
+  port: 9090
+
+sensor:
+  chip_read_interval_ms: 500
+  weight_stable_threshold: 5
+  min_cat_weight_kg: 2.0
+  max_cat_weight_kg: 10.0
+  heartbeat_interval_sec: 10
